@@ -1,9 +1,10 @@
 # Kaffee-Karten für Home Assistant
 
-Dashboardkarte zum Eintragen von Espresso-Bezügen mit Ampel-Reglern.
+Dashboardkarten für Espresso: Bohnen und Rezepte anzeigen, Bezüge mit Ampel-Reglern eintragen.
 
 ## Karten
 
+- `custom:kaffee-karte-v2` – Bohnen-Datenbank in der Kartenkonfiguration (`bohnen[]` mit `bester`, `naechster`, `ziele`, `bezuege`): Rezept, Ablauf, Durchlauf-Diagramm, Frische ab Röstdatum, Bezüge mit Ampel.
 - `custom:kaffee-eingabe` – Bezug eintragen: Bohne, Getränk, Brühmodus, Sieb, Dosis, Sprühstöße, Mahlgrad, Temperatur, Gramm in der Tasse, Pumpenzeit, erste Tropfen, Volumen, Milchtemperatur, Geschmack (Säure, Bitterkeit, Süße, Körper, Kratzig, Gesamturteil), Notiz. Speichern über ein Skript in eine To-do-Liste.
 
 ## Installation (Home Assistant 2026.11 und neuer)
